@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+ <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+            <aside>
+        <div><i class="fa-solid fa-store"></i> <p>بقالة النور</p> </div>
+<ul>
+  <li><a href="index.html"><i class="fa-solid fa-house"></i><p>الرئيسية</p> </a></li>
+    <li> <a href="customers.html"><i class="fa-solid fa-box-open"></i><p>السلع</p> </a></li>
+    <li> <a href="custem.html"><i class="fa-solid fa-people-group"></i><p>الزبائن</p> </a></li>
+    <li> <a href="custem.html"><i class="fa-solid fa-credit-card"></i><p>الديون</p> </a></li>
+    <li> <a href="buying.html"><i class="fa-solid fa-cart-shopping"></i> <p>المشتريات</p> </a></li>
+    <li> <a href="raports.html"><i class="fa-solid fa-chart-column"></i> <p>التقارير</p> </a> </li>
+    <li> <a href="index.html"><i class="fa-solid fa-gear"></i> <p>الإعدادت</p> </a></li>
+</ul>
+<div class="top-controls">
+
+    <!-- زر الوضع الليلي -->
+    <button id="themeBtn">
+        🌙
+    </button>
+
+    <!-- زر تغيير اللغة -->
+    <button id="langBtn">
+        EN
+    </button>
+
+</div>
+    </aside>
+    <div class="customers" style="width: 100%;height: auto;">
+        <div class="nav-customers" style="width: 100%;height: 20vh;">
+       <h4>عرض جميع الزبائن</h4>
+       <button id="add-customer-btn" onclick="addCustomer()">إضافة زبون</button>
+      <div id="letters-container" style="display: flex;align-items: center;justify-content: center; width: 100%; height: 100vh;gap: 5px; background-color: aquamarine;">
+
+      </div>
+
+
+
+        
+    </div> 
+
+        <div id="customers">
+       
+            
+            
+        </div>
+       
+       
+
+        <div id="form">
+        
+            <input id="name" type="text" placeholder="الزبون">
+            <input id="price" type="number" placeholder="السعر">
+            <input id="number" type="number" placeholder="الرقم">
+            <button id="add-btn" onclick="addthisCustomer(event)">إضافة</button>
+           
+            <button id="btn3" onclick=" closeForm()" >الخروج</button>
+      
+    </div>
+    <div id="overlay"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="f.js"></script>
+    <script src="settings.js"></script>
+    <script src="script.js"></script>
+</body>
+    
+</html>

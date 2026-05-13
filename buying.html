@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+            <aside>
+        <div><i class="fa-solid fa-store"></i> <p>بقالة النور</p> </div>
+<ul>
+  <li><a href="index.html"><i class="fa-solid fa-house"></i><p>الرئيسية</p> </a></li>
+    <li> <a href="customers.html"><i class="fa-solid fa-box-open"></i><p>السلع</p> </a></li>
+    <li> <a href="custem.html"><i class="fa-solid fa-people-group"></i><p>الزبائن</p> </a></li>
+    <li> <a href="debt.html"><i class="fa-solid fa-credit-card"></i><p>الديون</p> </a></li>
+    <li> <a href="buying.html"><i class="fa-solid fa-cart-shopping"></i> <p>المشتريات</p> </a></li>
+    <li> <a href="raports.html"><i class="fa-solid fa-chart-column"></i> <p>التقارير</p> </a> </li>
+    <li> <a href="index.html"><i class="fa-solid fa-gear"></i> <p>الإعدادت</p> </a></li>
+</ul>
+<div class="top-controls">
+
+    <!-- زر الوضع الليلي -->
+    <button id="themeBtn">
+        🌙
+    </button>
+
+    <!-- زر تغيير اللغة -->
+    <button id="langBtn">
+        EN
+    </button>
+
+</div>
+    </aside>
+<section>
+    <header>
+        <div class="bar-search">
+<div class="bar"><i class="fa-solid fa-bars"></i></div>
+<div class="input-search">
+    <input type="search" placeholder="بحث عن صنف او عميل ..." id="search-buying">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+        </div>
+<div class="img-user">
+    <p id="user">المستخدم</p>
+ <img src="./—Pngtree—user profile avatar_13369988.png" alt="">
+
+<div class="bell-container">
+
+    <i class="fa-solid fa-bell"
+       onclick="showBarannounc(this)"></i>
+
+    <div class="showannounc"></div>
+
+</div>
+</div>
+    </header>
+    <main>
+<nav>
+   
+    <button>عملية الشراء</button>
+       <div class="date">
+        <div class="date-info">
+            <div id="date"></div>
+            <div id="month"></div> 
+            <div id="year"></div> 
+        </div>
+        <div class="hours">
+            <div id="minute"></div>  
+            <div id="hour"></div>  
+
+        </div>
+     
+    </div>
+
+</nav>
+
+<div class="sectioning">
+<div class="asiding">
+
+    <div class="customers">
+        <div class="nav-customers">
+            <div>التصنيفات</div> 
+              <button id="all" onclick="allshow()">الكل</button>
+<div class="category">
+  <button type="button" data-type="مواد غذائية جافة">مواد غذائية جافة</button>
+  <button type="button" data-type="مواد تنظيف">مواد تنظيف</button>
+  <button type="button" data-type="منتجات الألبان">منتجات الألبان</button>
+  <button type="button" data-type="مخبوزات">مخبوزات</button>
+  <button type="button" data-type="خضر وفواكه">خضر وفواكه</button>
+  <button type="button" data-type="مشروبات">مشروبات</button>
+  <button type="button" data-type="بقوليات">بقوليات</button>
+  <button type="button" data-type="العناية الشخصية">العناية الشخصية</button>
+  <button type="button" data-type="مواد أساسية">مواد أساسية</button>
+  <button type="button" data-type="المعلبات">المعلبات</button>
+  <button type="button" data-type="حلويات">الحلويات والوجبات الخفيفة</button>
+</div>
+            
+        </div> 
+        <div class="bar-searching">
+<div class="deletAll">مسح  </div>
+<div class="input-searching">
+    <input type="search" placeholder="بحث عن صنف او عميل ..." id="search-buying-sidebar">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+        </div>
+
+        <div class="product-carding" id="products">
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+               <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+               <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+        <div class="card">
+            <img src="./front_fr.7.400.jpg" alt="">
+            <div>اسم</div>
+            <div>السعر</div>
+            <div class=""> المخزون : <span>54</span></div>
+        <button class="propretying"> +</button>
+        </div>
+       </div>
+       
+<div class="dropdown">
+    <button id="prev"><</button>
+
+    <button class="page" data-page="1">1</button>
+    <button class="page" data-page="2">2</button>
+    <button class="page" data-page="3">3</button>
+    <button class="page" data-page="4">4</button>
+    <button class="page" data-page="5">5</button>
+
+    <button id="next">></button>
+</div>
+  
+</div>
+</div>
+     <div class="producting">
+        <div class="nav-product"> <h4>مسح الكل</h4> <h4>سلة المشتريات</h4> </div>
+        <div class="nav-product">
+             <h4>مسح الكل</h4>
+              <h4>سلة المشتريات</h4>
+              <h4>سلة المشتريات</h4>
+              <h4>سلة المشتريات</h4>
+         </div>
+
+         <div class="product-cardcard">
+          <!-- <div class="cardcard">
+              <img src="./front_fr.7.400.jpg" alt="">
+              <h5>اسم</h5>
+              
+              <div class="stock"> <button>+</button><span>1</span><button>-</button></div>
+              <div > السعر <span>54</span></div>
+          <div class="proprety"> الاجمالي</div>
+          <button class="proprety">* </button>
+
+          </div>
+          <div class="cardcard">
+              <img src="./front_fr.7.400.jpg" alt="">
+              <h5>اسم</h5>
+              
+              <div class="stock"> <button>+</button><span>1</span><button>-</button></div>
+              <div > السعر <span>54</span></div>
+          <div class="proprety"> الاجمالي</div>
+          <button class="proprety">* </button>
+
+          </div>
+          <div class="cardcard">
+              <img src="./front_fr.7.400.jpg" alt="">
+              <h5>اسم</h5>
+              
+              <div class="stock"> <button>+</button><span>1</span><button>-</button></div>
+              <div > السعر <span>54</span></div>
+          <div class="proprety"> الاجمالي</div>
+          <button class="proprety">* </button>
+
+          </div>
+          <div class="cardcard">
+              <img src="./front_fr.7.400.jpg" alt="">
+              <h5>اسم</h5>
+              
+              <div class="stock"> <button>+</button><span>1</span><button>-</button></div>
+              <div > السعر <span>54</span></div>
+          <div class="proprety"> الاجمالي</div>
+          <button class="proprety">* </button>
+
+          </div> -->
+         </div>
+
+<div class="nav-product"> <h4>المجموع الكلي </h4> <h4 id="totalall">0.00</h4> </div>
+<div class="payment-type">
+نوع الدفع 
+<div class="type-operat">
+    <button id="credit-card-btn" style="color: orangered;"><i class="fa-solid fa-credit-card" ></i>دين (على الزبون)</button>
+    <button id="cash" style="color: green;"><i class="fa-solid fa-money-bill-wave"></i>دفع فوري (كاش)</button>
+
+</div>
+</div>
+
+<div class="info-operat">
+    <div class="info-custm">
+        <div class="choose-custm">
+            <div>اختر الزبون (اختياري)</div>
+            <div class="add-custm">
+                 <button style="border: none; border-radius: 5px;" onclick="addCustomer()">+</button>
+            <select name="" id="customerSelect" style="outline: none;"></select>
+
+            </div>
+           
+        </div>
+        <div class="payment">
+            <button style="width: 30px;height: 20px;align-self:center; " id="pay-btn"> دفع</button>
+            <button id="paybtncredit" onclick="creditPay()">تأكيد </button>
+            <div>المبلغ المدفوع   <spadiv id="paymentAmount">0.00</spadiv></div>
+           
+        </div>
+    </div>
+    <div class="debt-custm">
+        <div class="prev">
+            <div>دين سابق <span id="credit">0.00</span></div>
+            <div>الدين بعد هذه العملية  <span id="totalcredit">0.00</span></div>
+        </div>
+
+        <div class="rest">
+            <div>الباقي</div>
+            <div id="restAmount">0.00</div>
+        </div>
+
+
+    </div>
+    <div class="remark">
+        ملاحظات (اختياري)
+        <textarea name="" id="remark"></textarea>
+    </div>
+   
+<div class="decision">
+    <button onclick="downloadPDF()"> <i class="fa-solid fa-check"></i>اتمام البيع</button>
+    <button onclick="printPage()"><i class="fa-solid fa-print"></i>طباعة الفاتورة</button>
+    <button><i class="fa-solid fa-xmark"></i>الغاء العملية </button>
+    
+</div>
+</div>
+    </div>
+
+</div>
+    </main>
+</section>
+<div class="showcash" style="display: none; width: 100%; height: auto; ">
+    
+
+</div>
+
+
+
+    
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="f.js"></script>
+<script src="settings.js"></script>
+<script src="script.js"></script>
+</html>

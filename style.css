@@ -1,0 +1,1079 @@
+
+*{
+    direction: rtl;
+    
+
+}
+body{
+
+    width: 100%;
+    height: 100vh;
+    display: flex;
+     direction: rtl;
+     margin: 0%;
+     box-sizing: border-box;
+     position: relative;
+   
+
+
+
+}
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+}
+/* aside */ 
+aside{
+    box-sizing: border-box;
+    width: 15%;
+    height: auto;
+    background-color: rgb(5, 5, 122);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+       color: white;
+      
+}
+ul{
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    padding-right: 0;
+    margin-top: 0;
+    justify-content: center;
+    gap: 5px;
+    width: 80%;
+    height: 50vh;
+  
+
+   
+
+}
+ul li a{
+    cursor: pointer;
+    transition: 0.35s;
+   
+      display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 5px;
+    width: 100%;
+    height: 5vh;
+
+}
+li p{
+    width: 50%;
+    
+    display: flex;
+
+}
+ul li:hover{
+    background-color: rgb(48, 36, 218);
+    border-radius: 5px;
+
+}
+aside div {
+        cursor: pointer;
+    transition: 0.5s;
+    
+      display: flex;
+    justify-content: space-around;
+    align-items: center;
+font-size: 20px;
+    gap: 5px;
+    width: 80%;
+    height: 10vh;
+}
+a{
+       text-decoration: none;
+    list-style: none;
+    color: white; 
+}
+
+/* // aside // */ 
+
+/* section */ 
+section{
+    width: 85%;
+    height: 100%;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+
+}
+/* header */ 
+header{
+    width: 100%;
+    height: 10%;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    
+}
+.bar-search{
+    width: 50%;
+    background-color: rgb(43, 255, 0);
+    margin-right: 10px;
+    display: flex;
+    gap: 40px;
+    height: 100%;
+    align-items: center;
+   
+
+   
+
+}
+.bar {
+ border-radius: 20%;
+ background-color: rgb(120, 120, 180);
+ width: 30px;
+ height: 30px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.bar-search input{
+    width: 100%;
+    height: 5vh;
+    outline: none;
+    border: none;
+    padding-right: 100px;
+    border-radius: 5px;
+
+}
+.input-search{
+    position: relative;
+
+}
+.fa-magnifying-glass{
+    position: absolute;
+    top: 50%;
+  right: 5px;
+    transform: translateY(-50%);
+    pointer-events: none;
+
+}
+.img-user{
+    width: 50%;
+    background-color: rgb(0, 255, 255);
+ 
+ display: flex;
+align-items: center;
+justify-content: flex-end;
+   padding-left: 20px;
+   gap: 10px;
+    height: 100%;
+
+}
+.img-user img{
+    width: 15%;
+ height: 90%;
+}
+.fa-bell{
+font-size: 20px;
+color: rgb(54, 34, 183);
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+
+}
+.fa-bell::after {
+    display: none;
+    position: absolute;
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: red;
+    top: 0;
+    right: 0;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px white;
+}
+.fa-bell.has-notification::after {
+    display: block;
+}
+.showcash{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: aquamarine;
+}
+table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:8px;
+}
+.nav-fact{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+#tfoot{
+    display: flex;
+    width: 90%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+td, th{
+    padding:10px;
+    border-radius:5px;
+   
+    text-align:center;
+}
+.totalcredit{
+    background-color: yellow;
+}
+.showannounc{
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    z-index: 100001;
+    width: 200px;
+    height: auto;
+}
+.showannounc.active{
+    display: block;
+}
+.notification{
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+.bell-container{
+    position: relative;
+}
+
+/* // header // */
+
+
+/* main */
+main{
+    width: 100%;
+    height: 90%;
+    display: flex;
+   
+    align-items: center;
+display: flex;
+flex-direction: column;
+    
+   
+    background-color: chocolate;
+}
+nav{
+    width: 100%;
+    height: 7%;
+    background-color: rgb(15, 106, 134);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav button{
+    border-radius: 5px;
+    width: 100px;
+    height: 30px;
+    border: none;
+
+}
+nav .date{
+    background-color: aquamarine;
+    width: 20%;
+    height: 80%;
+    display: flex;
+   flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.hours,.date-info{
+    display: flex;
+
+  
+
+}
+#login{
+    display: none;
+    position: fixed;
+  top: 35%;
+  right: 30%;
+  z-index: 1000;
+ 
+ 
+
+    background-color: brown;
+    width: 40%;
+    height: 30%;
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 5px;
+
+
+
+
+}
+.articles{
+ width: 100%;
+    height: 23%;
+background-color: brown;
+place-items: center;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 20px;
+}
+article{
+    background-color: crimson;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 5px;
+   
+}
+article button{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    background-color: cadetblue;
+
+
+}
+article button i {
+    font-size: 20px;
+}
+
+.section{
+    display: flex;
+    width: 100%;
+    background-color: yellow;
+    height: 70%;
+}
+.aside{
+    width: 40%;
+    background-color: rgb(204, 4, 4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+
+}
+
+.customer{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: violet;
+    
+}
+.info-customer > p:first-of-type{
+    background-color: cadetblue;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.button button{
+       background-color: cadetblue;
+    border-radius: 10px;
+    width: 60px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+
+
+.info-customer{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: seagreen;
+
+
+}
+.info-customer div{
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+.name-timecustomer{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.customer .button{
+
+         width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(124, 11, 64);
+}
+.debt{
+      width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: violet; 
+    gap: 5px;
+
+}
+
+
+
+.product{
+    width: 60%;
+     height: 100%;
+    background-color: rgb(26, 23, 39);
+    display: flex;
+    flex-direction: column;
+}
+.nav-product{
+    width: 100%;
+    height: 5%;
+    background-color: sandybrown;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+   
+}
+.product-card{
+  
+   
+     width: 100%;
+    height: auto;
+background-color: rgb(42, 46, 165);
+
+padding-top: 5px;
+
+    
+
+}
+#latest-products{
+    width: 100%;
+    height: auto;
+    background-color: brown;
+padding-top: 5px;
+ display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr 1fr ;
+    gap: 10px;
+}
+.card{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+   
+
+    background-color: saddlebrown;
+   
+
+}
+.card img{
+    width: 50%;
+    height: 40%;
+}
+.proprety button{
+    background-color: cadetblue;
+    border: none;
+    border-radius: 5px;
+
+}
+
+/* buying */
+.sectioning{
+    display: flex;
+    width: 100%;
+    background-color: yellow;
+    height: 93%;
+}
+.asiding{
+    width: 50%;
+    background-color: rgb(204, 4, 4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+
+}
+.customers{
+    width: 90%;
+    height: 100%;
+    background-color: steelblue;
+    display: flex;
+    flex-direction: column;
+      gap: 5px;
+
+
+}
+.nav-customers{
+    width: 100%;
+    height: 30%;
+    background-color: sandybrown;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.input-searching input{
+    width: 90%;
+    height: 5vh;
+    outline: none;
+    border: none;
+    padding-right: 100px;
+    border-radius: 5px;
+
+}
+.input-searching{
+    position: relative;
+
+}
+.fa-magnifying-glass{
+    position: absolute;
+    top: 50%;
+  right: 5px;
+    transform: translateY(-50%);
+    pointer-events: none;
+
+}
+#paybtncredit{
+   width: 30px;
+    height: 20px;
+    align-self:center;
+}
+.bar-searching{
+    width: 90%;
+    background-color: rgb(43, 255, 0);
+    margin-right: 10px;
+    display: flex;
+    gap: 40px;
+    height: 10%;
+    align-items: center;
+   
+
+   
+
+}
+.deletAll{
+ border-radius: 20%;
+ background-color: rgb(195, 195, 216);
+ 
+ 
+ padding: 10px 20px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.product-carding{
+  
+   
+     width: 100%;
+    height: auto;
+background-color: rgb(46, 165, 42);
+
+padding-top: 5px;
+    display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr 1fr ;
+    gap: 10px; */
+    
+
+    
+}
+.propretying{
+cursor: pointer;
+    background-color: cadetblue;
+    border: none;
+    border-radius: 5px;
+}
+.cardcard{
+    height: 7vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: chartreuse;
+}
+.cardcard img{
+    width: 10%;
+    height: 70%;
+}
+.producting{
+     width: 50%;
+    height: 100%;
+    background-color: rgb(26, 23, 39);
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.product-cardcard{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+
+}
+.stock{
+    background-color: aqua;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.payment-type {
+   width: 100%;
+ height: 10vh;
+    background-color: rgb(0, 26, 255);
+  
+    
+
+   
+
+}
+.payment-type p{
+    width: 100%;
+   height: auto;
+    
+    background-color: yellowgreen;
+  
+}
+.type-operat{
+    width: 100%;
+    height:7vh;
+    background-color: rgb(89, 0, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+ 
+}
+.type-operat button{
+    cursor: pointer;
+    width: 40%;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 5px;
+    border: none;
+
+
+
+
+
+}
+.info-operat{
+    width: 100%;
+    background-color: aqua;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-between;
+}
+.info-custm{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    background-color: yellow;
+    justify-content: space-around;
+
+}
+.choose-custm{
+    background-color: chocolate;
+  width: 50%;
+  height: 5vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+.add-custm{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+
+}
+.add-custm select{
+    width: 70%;
+}
+.payment{
+       background-color: rgb(38, 33, 109);
+  width: 50%;
+  height: 100%;
+    display: flex;  
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.debt-custm{
+      width: 100%;
+    height: 5vh;
+    display: flex;
+    background-color: yellow;
+    justify-content:center;
+    align-items: center;
+}
+.prev{
+       background-color: rgb(54, 9, 27);
+  width: 50%;
+ 
+    display: flex;
+    flex-direction: column;
+}
+.rest{
+           background-color: rgb(23, 9, 153);
+  width: 50%;
+ 
+    display: flex;  
+    flex-direction: column;
+}
+.remark{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+height: 10vh;
+width: 100%;
+
+}
+
+.decision{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    align-items: center;
+    
+    justify-content: space-around;
+
+}
+.decision button{
+    width: 25%;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 5px;
+    border: none;
+}
+.remark textarea{
+width: 70%;
+outline: none;
+}
+/* // buying // */ 
+
+/* // section // */ 
+button{
+    cursor: pointer;
+}
+
+#form{
+      display: none;
+    position: fixed;
+  top: 35%;
+  right: 30%;
+  z-index: 1000;
+ 
+ 
+
+    background-color: brown;
+    width: 40%;
+    height: 30%;
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+   
+    border-radius: 5px;
+
+
+
+}
+.category{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+
+}
+.category button{
+    width: 9%;
+    height: 90%;
+    background-color:yellow;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+.letter-btn{
+    border: none;
+    width: 30px;
+    height: 30px;
+    background-color: cadetblue;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.rapport{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+#quantityproducts{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(255, 0, 0);
+}
+/* =======================
+   الأزرار
+======================= */
+
+.top-controls{
+    display: flex;
+    gap: 10px;
+}
+
+.top-controls button{
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    background: #eee;
+    transition: 0.3s;
+}
+
+.top-controls button:hover{
+    transform: scale(1.05);
+}
+
+
+/* =======================
+   الوضع الليلي
+======================= */
+
+body.dark{
+    background: #111;
+    color: white;
+}
+
+/* مثال للكروت */
+
+body.dark .card{
+    background: #1e1e1e;
+    color: white;
+}
+
+/* مثال للنوافذ */
+
+body.dark .popup{
+    background: #222;
+}
+/* media screen */ 
+@media (max-width: 600px){ 
+    body{
+        position: relative;
+    }
+    aside{
+        position: fixed;
+        width: 100%;
+        height: 10%;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       
+        bottom: 0;
+    }
+aside div:first-of-type{
+    display: none;
+}
+        aside ul {
+            margin-top: 5px;
+
+            display: flex;
+          align-items: center;
+           justify-content: center;
+            flex-direction: row;
+width: 90%;
+
+font-size: 10px;
+gap: 2px;
+height: 100%;
+        }
+aside li{
+    background-color: aqua;
+    height: 100%;
+width: 20%;
+padding-top: 5px;
+    display: flex;
+   flex-direction: column;
+    align-items: center;
+    
+}
+aside li a {
+    display: flex;
+    flex-direction: column;
+}
+
+
+        
+
+
+   
+    section{
+        width: 100%;
+        height: 90%;
+
+    }
+    .input-search{
+display: none;
+}
+.bar-search{
+    width: 20%;
+}
+.img-user{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+.bar-searching{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    
+
+}
+.input-searching{
+    align-items: center;
+}
+.product-carding{
+    width: 100%;
+    height: auto;
+}
+.sectioning{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+.asiding{
+    width: 100%;
+    height: auto;
+}
+.producting{
+    width: 100%;
+    height: auto;
+}
+main{
+    width: 100%;
+    height: auto;
+    gap: 10px;
+}
+.articles{
+     grid-template-columns: 1fr 1fr ;
+     height: auto;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+
+}
+.aside{
+    width: 100%;
+    height: auto;
+}
+.product{
+    width: 100%;
+    height: auto;
+}
+
+}
+ /* @media (max-width: 600px){ 
+
+    body{
+        position: relative;
+        padding-bottom: 60px; /* مهم حتى لا يغطي aside المحتوى */
+   
+@media (min-width: 601px) and (max-width: 1024px){
+
+}
+@media (min-width: 1025px) {
+
+}

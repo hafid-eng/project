@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+<aside>
+        <div><i class="fa-solid fa-store"></i> <p>بقالة النور</p> </div>
+<ul>
+  <li><a href="index.html"><i class="fa-solid fa-house"></i><p>الرئيسية</p> </a></li>
+    <li> <a href="customers.html"><i class="fa-solid fa-box-open"></i><p>السلع</p> </a></li>
+    <li> <a href="custem.html"><i class="fa-solid fa-people-group"></i><p>الزبائن</p> </a></li>
+    <li> <a href="debt.html"><i class="fa-solid fa-credit-card"></i><p>الديون</p> </a></li>
+    <li> <a href="buying.html"><i class="fa-solid fa-cart-shopping"></i> <p>المشتريات</p> </a></li>
+    <li> <a href="raports.html"><i class="fa-solid fa-chart-column"></i> <p>التقارير</p> </a> </li>
+    <li> <a href="index.html"><i class="fa-solid fa-gear"></i> <p>الإعدادت</p> </a></li>
+</ul>
+<div class="top-controls">
+
+    <!-- زر الوضع الليلي -->
+    <button id="themeBtn">
+        🌙
+    </button>
+
+    <!-- زر تغيير اللغة -->
+    <button id="langBtn">
+        EN
+    </button>
+
+</div>
+    </aside>
+<section>
+    <header>
+        <div class="bar-search">
+<div class="bar"><i class="fa-solid fa-bars"></i></div>
+<div class="input-search">
+    <input type="search" placeholder="بحث عن صنف او عميل ..." id="search-products">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+        </div>
+<div class="img-user">
+    <p id="user">المستخدم</p>
+ <img src="./—Pngtree—user profile avatar_13369988.png" alt="">
+
+<div class="bell-container">
+
+    <i class="fa-solid fa-bell"
+       onclick="showBarannounc(this)"></i>
+
+    <div class="showannounc"></div>
+
+</div>
+</div>
+    </header>
+    <main>
+
+    <div class="customers">
+        
+        <div class="nav-customers">
+            <div>التصنيفات</div> 
+            <button id="all" onclick="allshow()">الكل</button>
+            <div class="category">
+                  <button type="button" id="مواد غذائية جافة">مواد غذائية جافة</button>
+  <button type="button" id="مواد تنظيف">مواد تنظيف</button>
+  <button type="button" id="منتجات الألبان">منتجات الألبان</button>
+  <button type="button" id="مخبوزات">مخبوزات</button>
+  <button type="button" id="خضر وفواكه">خضر وفواكه</button>
+  <button type="button" id="مشروبات">مشروبات</button>
+  <button type="button" id="بقوليات">بقوليات</button>
+  <button type="button" id="العناية الشخصية">العناية الشخصية</button>
+  <button type="button" id="مواد أساسية">مواد أساسية</button>
+  <button type="button" id="المعلبات">المعلبات</button>
+  <button type="button" id="حلويات">الحلويات والوجبات الخفيفة</button>
+
+            </div>
+            
+        </div> 
+        <div class="bar-searching">
+            <div class="deletAll">مسح  </div>
+            <button type="button" id="btn4" onclick="addProduct()">إضافة منتج </button>
+            <button type="button" id="btn-api" onclick="getApiProducts()">استيراد من API</button>
+<div class="input-searching">
+    <input type="search" placeholder="بحث عن صنف او عميل ..." id="search-products">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+        </div>
+
+        <div class="product-carding" id="products">
+  
+       </div>
+       
+<div class="dropdown">
+    <button id="prev"><</button>
+  <div id="pages"></div>
+
+    <button id="next">></button>
+</div>
+  
+</div>
+</div>
+</main>
+
+
+
+ <div id="overlay"></div>
+<form id="form">
+  <input type="text" id="name" placeholder="اسم المنتج" required>
+  <label>اختر التصنيف:</label>
+<select id="type">
+  <option value="">-- اختر --</option>
+  <option value="مواد غذائية جافة">مواد غذائية جافة</option>
+  <option value="مواد تنظيف">مواد تنظيف</option>
+  <option value="منتجات الألبان">منتجات الألبان</option>
+  <option value="مخبوزات">مخبوزات</option>
+  <option value="خضر وفواكه">خضر وفواكه</option>
+  <option value="مشروبات">مشروبات</option>
+  <option value="بقوليات">بقوليات</option>
+  <option value="العناية الشخصية">العناية الشخصية</option>
+  <option value="مواد أساسية">مواد أساسية</option>
+  <option value="المعلبات">المعلبات</option>
+  <option value="حلويات">الحلويات والوجبات الخفيفة</option>
+</select>
+  <input type="number" id="price" placeholder="السعر" required>
+  <input type="number" id="stock" placeholder="المخزون" required>
+  <input type="text" id="img" placeholder="رابط الصورة">
+<button type="submit" onclick="addthisProduct(event)">اضافة</button>
+<button type="button" onclick="closeForm()">خروج</button>
+</form>
+
+</body>
+<script src="settings.js"></script>
+<script src="script.js"></script>
+</html>

@@ -1,0 +1,94 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+            <aside>
+        <div><i class="fa-solid fa-store"></i> <p>بقالة النور</p> </div>
+<ul>
+  <li><a href="index.html"><i class="fa-solid fa-house"></i><p>الرئيسية</p> </a></li>
+    <li> <a href="customers.html"><i class="fa-solid fa-box-open"></i><p>السلع</p> </a></li>
+    <li> <a href="custem.html"><i class="fa-solid fa-people-group"></i><p>الزبائن</p> </a></li>
+    <li> <a href="debt.html"><i class="fa-solid fa-credit-card"></i><p>الديون</p> </a></li>
+    <li> <a href="buying.html"><i class="fa-solid fa-cart-shopping"></i> <p>المشتريات</p> </a></li>
+    <li> <a href="raports.html"><i class="fa-solid fa-chart-column"></i> <p>التقارير</p> </a> </li>
+    <li> <a href="index.html"><i class="fa-solid fa-gear"></i> <p>الإعدادت</p> </a></li>
+</ul>
+<div class="top-controls">
+
+    <!-- زر الوضع الليلي -->
+    <button id="themeBtn">
+        🌙
+    </button>
+
+    <!-- زر تغيير اللغة -->
+    <button id="langBtn">
+        EN
+    </button>
+
+</div>
+    </aside>
+<section>
+
+<div class="aside" style="width: 100%; display: flex; flex-direction: row;">
+
+    <div class="customers">
+        <div class="nav-customers">
+        <h4>عرض جميع الديون</h4> 
+        <div class="filter">
+            <button class="btn-debt" onclick="showCustomersDebtQuantity()">حسب مبلغ الديون </button>
+            <button class="btn-old" onclick="showCustomersDebtolder()">حسب الأقدمية </button>
+        </div>
+    </div> 
+<div id="customersDebt">
+   <div class="debt">
+            <h5>فلان</h5>
+
+                    <h4>السعر</h4>
+            
+
+          
+            <div class="button">
+                <button>التفاصيل</button>
+
+            </div>
+            
+            
+        </div>
+    
+</div>
+     
+       
+    </div>
+    <div class="customers">
+        <div class="nav-customers">
+       <h4>احدث الزبائن</h4> <h4>عرض جميع الزبائن</h4>
+    </div> 
+
+        <div id="latest-customers"></div>
+       
+        <div class="totalcredit">مجموع الديون : </div>
+    </div>
+</div>
+
+</section>
+
+
+
+    
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="f.js"></script>
+<script src="settings.js"></script>
+<script src="script.js"></script>
+</html>

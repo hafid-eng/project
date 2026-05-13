@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+ <aside>
+        <div><i class="fa-solid fa-store"></i> <p>بقالة النور</p> </div>
+<ul>
+  <li><a href="index.html"><i class="fa-solid fa-house"></i><p>الرئيسية</p> </a></li>
+    <li> <a href="customers.html"><i class="fa-solid fa-box-open"></i><p>السلع</p> </a></li>
+    <li> <a href="custem.html"><i class="fa-solid fa-people-group"></i><p>الزبائن</p> </a></li>
+    <li> <a href="debt.html"><i class="fa-solid fa-credit-card"></i><p>الديون</p> </a></li>
+    <li> <a href="buying.html"><i class="fa-solid fa-cart-shopping"></i> <p>المشتريات</p> </a></li>
+    <li> <a href="raports.html"><i class="fa-solid fa-chart-column"></i> <p>التقارير</p> </a> </li>
+    <li> <a href="index.html"><i class="fa-solid fa-gear"></i> <p>الإعدادت</p> </a></li>
+</ul>
+<div class="top-controls">
+
+    <!-- زر الوضع الليلي -->
+    <button id="themeBtn">
+        🌙
+    </button>
+
+    <!-- زر تغيير اللغة -->
+    <button id="langBtn">
+        EN
+    </button>
+
+</div>
+    </aside>
+<section>
+    <header>
+        <div class="bar-search">
+<div class="bar"><i class="fa-solid fa-bars"></i></div>
+<div class="input-search">
+    <input type="search" placeholder="بحث عن صنف او عميل ..." id="search-home">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+        </div>
+        <div class="img-user">
+            <p id="user">المستخدم</p>
+            <button id="btn" onclick="login()" >تسجيل الدخول </button>
+    <button id="btn4" onclick="logouting()" >الخروج</button>
+ <img src="./—Pngtree—user profile avatar_13369988.png" alt="">
+
+<div class="bell-container">
+
+    <i class="fa-solid fa-bell"
+       onclick="showBarannounc(this)"></i>
+
+    <div class="showannounc"></div>
+
+</div>
+</div>
+    </header>
+    <main>
+<nav>
+    <h3>المتجر </h3>
+    <a href="buying.html"><button>عملية الشراء</button></a>
+    <div class="date">
+        <div class="date-info">
+            <div id="date"></div>
+            <div id="month"></div> 
+            <div id="year"></div> 
+
+        </div>
+        <div class="hours">
+            <div id="minute"></div>  
+            <div id="hour"></div>  
+
+        </div>
+     
+    </div>
+
+</nav>
+<div class="articles">
+
+    <article>
+        <div>
+            <p>مبيعات اليوم</p>
+            <span id="sales-today">0 دج</span>
+            <p>عن امس </p>
+        </div>
+        <button><i class="fa-solid fa-chart-column" style="color: darkslateblue;"></i></button>
+        
+    </article>
+    <article>
+       <div>
+            <p>إجمالي الديون </p>
+            <span id="total-debt">0 دج</span> 
+            <p><a href="" style="color: orangered;">عرض الديون</a></p>
+        </div>
+        <button><i class="fa-solid fa-credit-card" style="color: orangered;"></i></button>
+        
+    </article>
+    <article>
+       <div>
+            <p> إجمالي الزبائن</p>
+            <span id="total-customers">0</span> 
+            <p><a href="" style="color: rgb(33, 33, 240);">عرض الزبائن</a></p>
+        </div>
+        <button><i class="fa-solid fa-people-group" style="color: rgb(33, 33, 240);"></i></button>
+        
+    </article>
+    <article>
+       <div>
+            <p> إجمالي السلع</p>
+            <span id="total-products">0</span> 
+           <p><a href="./customers.html" style="color:green ;">عرض السلع</a></p> 
+        </div>
+        <button><i class="fa-solid fa-box-open" style="color: green;"></i></button>
+        
+    </article>
+</div>
+<div class="section">
+<div class="aside">
+
+    <div class="customers">
+        <div class="nav-customers">
+       <h4>احدث الزبائن</h4> <h4>عرض جميع الزبائن</h4>
+    </div> 
+
+        <div id="latest-customers"></div>
+       
+    </div>
+    <div class="customers">
+        <div class="nav-customers">
+        <h4>احدث الديون</h4> <h4>عرض جميع الديون</h4> 
+    </div> 
+ <div id="latest-customers"></div>
+    
+       
+    </div>
+    
+</div>
+    <div class="product">
+        <div class="nav-product"> <h4>احدث السلع</h4> <h4>عرض جميع السلع</h4> </div>
+    
+        
+<div id="latest-products"></div>
+       
+    </div>
+
+</div>
+    </main>
+</section>
+
+
+    <div id="login">
+        
+            <input id="admin" type="text" placeholder="تسجيل المستخدم">
+            <input id="password" type="password" placeholder="تسجيل الكود">
+            <button id="btn2" onclick="entr()">الدخول</button>
+            <button id="btn3" onclick="logout()" >الخروج</button>
+      
+    </div>
+    <div id="overlay"></div>
+
+ 
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="f.js"></script>
+<script src="settings.js"></script>
+<script src="script.js"></script>
+</html>
